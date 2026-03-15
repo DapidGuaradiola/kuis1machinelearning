@@ -1,0 +1,21 @@
+{
+  "servers": {
+    "filesystem": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@modelcontextprotocol/server-filesystem",
+        "c:\\Users\\muham\\OneDrive\\Documents\\Kuliah\\Semester 6\\Machine Learning\\Works\\kuis1machinelearning"
+      ]
+    },
+    "git": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@modelcontextprotocol/server-git",
+        "--repository",
+        "c:\\Users\\muham\\OneDrive\\Documents\\Kuliah\\Semester 6\\Machine Learning\\Works"
+      ]
+    }
+  }
+}
